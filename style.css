@@ -1,0 +1,86 @@
+body {
+    font-family: 'Cinzel', serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('https://i.pinimg.com/originals/37/d2/69/37d269f1f7f7d9f82ff06d5b96d9e4a4.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+.quiz-container {
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 0 20px gold;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2em;
+    color: gold;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    height: 10px;
+    background: #444;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: gold;
+    border-radius: 5px;
+    transition: width 0.3s ease;
+}
+
+.btn-grid {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+    background: #ffd700;
+    transform: scale(1.05);
+}
+
+.correct {
+    background: green !important;
+    color: white;
+}
+
+.wrong {
+    background: crimson !important;
+    color: white;
+}
+
+.next-btn {
+    margin-top: 20px;
+    font-size: 1em;
+}
+
+#score {
+    margin-top: 15px;
+    font-size: 1.2em;
+}
